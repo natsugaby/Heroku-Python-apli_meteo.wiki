@@ -1,0 +1,1 @@
+Pour créer cette application j'ai utiliser du python pour faire l'application en elle même, j'ai utiliser flask pour le mettre faire la page web que j'ai disigné du html et du css. j'ai aussi utilisé postgrsql et psycopg2 pour sauvegarder toute les donné dans une base de donné.
